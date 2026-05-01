@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jerry – Gaming & Discord</title>
+    <meta property="og:title" content="Jerry – Gaming & Discord" />
+    <meta
+      property="og:description"
+      content="Ich zocke Rainbow Six Siege und Dead by Daylight (DBD). Komm in meinen Discord und finde Mitspieler."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://DEIN-LINK.HIER/" />
+    <meta property="og:image" content="https://DEIN-BILD.HIER/preview.png" />
+    <meta name="theme-color" content="#8b5cf6" />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0b1020;
+        --bg-image: none;
+        --bg-image-opacity: 0.26;
+        --bg-image-blur: 0px;
+        --card: rgba(255, 255, 255, 0.06);
+        --border: rgba(255, 255, 255, 0.12);
+        --text: rgba(255, 255, 255, 0.92);
+        --muted: rgba(255, 255, 255, 0.7);
+        --accent: #8b5cf6;
+        --accent2: #22c55e;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100svh;
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji",
+          "Segoe UI Emoji";
+        color: var(--text);
+        background: var(--bg);
+        position: relative;
+        isolation: isolate;
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background-image: var(--bg-image);
+        background-size: cover;
+        background-position: 50% 12%;
+        background-repeat: no-repeat;
+        opacity: var(--bg-image-opacity);
+        filter: saturate(1.05) contrast(1.05) blur(var(--bg-image-blur));
+        transform: scale(1.02);
+        z-index: -2;
+      }
+
+      body::after {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background: radial-gradient(1200px 700px at 15% 10%, rgba(139, 92, 246, 0.24), transparent 60%),
+          radial-gradient(900px 650px at 85% 20%, rgba(34, 197, 94, 0.2), transparent 55%),
+          radial-gradient(1100px 800px at 50% 100%, rgba(59, 130, 246, 0.14), transparent 60%),
+          linear-gradient(180deg, rgba(11, 16, 32, 0.4), rgba(11, 16, 32, 0.85));
+        z-index: -1;
+      }
+
+      .wrap {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 28px 18px 48px;
+      }
+
+      header {
+        display: grid;
+        gap: 14px;
+        padding: 22px 18px;
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.04));
+        backdrop-filter: blur(10px);
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(28px, 4vw, 42px);
+        letter-spacing: -0.02em;
+      }
+
+      .sub {
+        margin: 0;
+        color: var(--muted);
+        font-size: 16px;
+        line-height: 1.5;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 14px;
+        margin-top: 16px;
+      }
+
+      @media (min-width: 820px) {
+        .grid {
+          grid-template-columns: 1.1fr 0.9fr;
+        }
+      }
+
+      .card {
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        background: var(--card);
+        padding: 16px;
+      }
+
+      h2 {
+        margin: 0 0 10px;
+        font-size: 18px;
+        letter-spacing: -0.01em;
+      }
+
+      .list {
+        display: grid;
+        gap: 10px;
+      }
+
+      .pill {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 12px 12px;
+        background: rgba(0, 0, 0, 0.18);
+      }
+
+      .pill strong {
+        font-weight: 700;
+      }
+
+      .pill span {
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      .cta {
+        display: grid;
+        gap: 10px;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+        padding: 12px 14px;
+        border-radius: 14px;
+        border: 1px solid var(--border);
+        background: linear-gradient(180deg, rgba(139, 92, 246, 0.85), rgba(139, 92, 246, 0.55));
+        color: white;
+        text-decoration: none;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+      }
+
+      .btn:focus-visible {
+        outline: 3px solid rgba(139, 92, 246, 0.35);
+        outline-offset: 2px;
+      }
+
+      .btn.secondary {
+        background: linear-gradient(180deg, rgba(34, 197, 94, 0.75), rgba(34, 197, 94, 0.45));
+      }
+
+      .hint {
+        margin: 0;
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.5;
+      }
+
+      footer {
+        margin-top: 18px;
+        color: rgba(255, 255, 255, 0.55);
+        font-size: 12px;
+        text-align: center;
+      }
+
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size: 0.95em;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <header>
+        <h1>Hi, ich heiße Jerry</h1>
+        <p class="sub">
+          Ich zocke gerne <strong>Rainbow Six Siege</strong> und <strong>Dead by Daylight (DBD)</strong>. Mein Hobby ist
+          zocken — wenn du Mitspieler suchst, komm gern in meinen Discord.
+        </p>
+      </header>
+
+      <section class="grid" aria-label="Infos und Discord">
+        <article class="card">
+          <h2>Was ich spiele</h2>
+          <div class="list">
+            <div class="pill">
+              <div>
+                <strong>Rainbow Six Siege</strong><br />
+                <span>Taktik, Teamplay, Ranked & Fun</span>
+              </div>
+              <span>R6</span>
+            </div>
+            <div class="pill">
+              <div>
+                <strong>Dead by Daylight</strong><br />
+                <span>Survivor & Killer, entspannte Runden</span>
+              </div>
+              <span>DBD</span>
+            </div>
+          </div>
+        </article>
+
+        <aside class="card">
+          <h2>Discord</h2>
+          <div class="cta">
+            <a class="btn" href="https://discord.gg/9HSvTM9u" target="_blank" rel="noopener noreferrer">
+              joint wen ihr mit spielen wollt
+            </a>
+            <a class="btn secondary" href="https://discord.gg/9HSvTM9u" target="_blank" rel="noopener noreferrer">
+              Invite-Link öffnen
+            </a>
+            <a class="btn secondary" href="#" data-copy="einbisselkaufen" data-label="DBD: einbisselkaufen">
+              DBD: einbisselkaufen
+            </a>
+            <a class="btn secondary" href="#" data-copy="Rasalghul_XO" data-label="R6: Rasalghul_XO">
+              R6: Rasalghul_XO
+            </a>
+            <p class="hint">
+              Discord: <code>https://discord.gg/9HSvTM9u</code> · DBD-Name: <code>einbisselkaufen</code> · R6-Name:
+              <code>Rasalghul_XO</code> (anklicken zum Kopieren)
+            </p>
+          </div>
+        </aside>
+      </section>
+
+      <footer>
+        © <span id="year"></span> Jerry · Hintergrund: setze oben in CSS <code>--bg-image</code> auf dein DBD-Charakterbild
+        (als https-Link)
+      </footer>
+    </main>
+
+    <script>
+      document.getElementById("year").textContent = String(new Date().getFullYear());
+
+      const copyLinks = document.querySelectorAll("[data-copy]");
+      for (const link of copyLinks) {
+        link.addEventListener("click", async (event) => {
+          event.preventDefault();
+
+          const text = link.getAttribute("data-copy") ?? "";
+          const label = link.getAttribute("data-label") ?? link.textContent ?? "";
+          const original = label.trim();
+
+          try {
+            await navigator.clipboard.writeText(text);
+            link.textContent = "Kopiert!";
+            window.setTimeout(() => {
+              link.textContent = original;
+            }, 1200);
+          } catch {
+            window.prompt("Kopiere den Namen:", text);
+          }
+        });
+      }
+    </script>
+  </body>
+</html>
